@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Morrow — a softer way to wake up</title>
+  <meta name="description" content="Morrow is a quiet companion for the hours you keep. Sleep, focus, and presence — gently arranged around you.">
+  <meta name="theme-color" content="#f2ede3">
+  <link rel="canonical" href="https://liq35138-star.github.io/morrow-room-06/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://liq35138-star.github.io/morrow-room-06/">
+  <meta property="og:site_name" content="Morrow">
+  <meta property="og:title" content="Morrow — a softer way to wake up">
+  <meta property="og:description" content="A quiet companion for the hours you keep.">
+  <meta property="og:image" content="https://liq35138-star.github.io/morrow-room-06/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://liq35138-star.github.io/morrow-room-06/assets/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-stage="0">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="film" aria-hidden="true">
+    <div class="film__grain"></div>
+    <div class="film__scan"></div>
+    <div class="film__vignette"></div>
+    <div class="film__flash" id="flash"></div>
+  </div>
+
+  <canvas id="veil" aria-hidden="true"></canvas>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <div class="hud" id="hud" aria-hidden="true">
+    <span class="hud__live"><i></i> REC</span>
+    <span>ROOM 06</span>
+    <span class="hud__sep">/</span>
+    <span id="hudTime">00:00:00</span>
+    <span class="hud__sep">/</span>
+    <span id="hudVisitor">VISITOR 41001</span>
+  </div>
+
+  <header class="head" id="head">
+    <div class="head__inner">
+      <a class="brand" href="#top" aria-label="Morrow home">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 15.3A9.2 9.2 0 0 1 8.7 3.2a9.2 9.2 0 1 0 12.1 12.1Z" fill="currentColor"/>
+        </svg>
+        <span class="brand__word">morrow</span>
+        <span class="brand__tm">®</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#product" data-nav="product">Product</a>
+        <a href="#philosophy" data-nav="philosophy">Philosophy</a>
+        <a href="#stories" data-nav="stories">Stories</a>
+        <a href="#team" data-nav="team">Team</a>
+        <a href="#pricing" data-nav="pricing">Pricing</a>
+      </nav>
+
+      <div class="head__actions">
+        <button class="sound" id="soundToggle" type="button" aria-pressed="false" title="Toggle sound">
+          <span class="sound__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="sound__label" id="soundLabel">Sound off</span>
+        </button>
+        <a class="btn btn--nav magnetic" href="#pricing">Begin free</a>
+      </div>
+    </div>
+    <div class="head__progress"><span id="progressFill"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- 00 — THE FRONT DOOR -->
+    <section class="scene hero" id="top" data-stage="0">
+      <div class="wrap hero__wrap">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow reveal"><span class="eyebrow__dot"></span>Morrow 2.0 — now in open beta</p>
+            <h1 class="hero__title">
+              <span class="hero__line reveal" style="--d:1">A softer way</span>
+              <span class="hero__line reveal" style="--d:2">to <em>wake up.</em></span>
+            </h1>
+            <p class="hero__lede reveal" style="--d:3" id="heroLede" data-v0="A quiet companion for the hours you keep. Morrow learns your rhythm, softens the noise, and stays close — so you don’t have to hold everything alone." data-v2="A quiet companion for the hours you keep. Morrow learns your rhythm, softens the noise, and stays close — so you are never alone." data-v4="A quiet companion for the hours you keep. Morrow has learned your rhythm. It is very close now." data-v6="A quiet companion. It has been with you since the first section.">A quiet companion for the hours you keep. Morrow learns your rhythm, softens the noise, and stays close — so you don’t have to hold everything alone.</p>
+
+            <div class="hero__actions reveal" style="--d:4">
+              <a class="btn btn--primary magnetic" href="#pricing">Begin your first night <span class="btn__arrow">→</span></a>
+              <a class="btn btn--ghost" href="#product"><span class="btn__play">▶</span> See how it works</a>
+            </div>
+
+            <div class="trust reveal" style="--d:5">
+              <div class="trust__avatars" aria-hidden="true">
+                <span class="trust__avatar" style="--a:#c9b394"><b>P</b></span>
+                <span class="trust__avatar" style="--a:#a7b0a1"><b>D</b></span>
+                <span class="trust__avatar" style="--a:#b9a5a0"><b>J</b></span>
+                <span class="trust__avatar" style="--a:#a4a9b7"><b>M</b></span>
+                <span class="trust__avatar trust__avatar--more"><b>+</b></span>
+              </div>
+              <p><strong id="trustCount" data-v0="41,000" data-v3="41,001" data-v5="41,003">41,000</strong> quiet homes and counting</p>
+            </div>
+          </div>
+
+          <div class="hero__art">
+            <div class="arch reveal" style="--d:2" id="arch">
+              <div class="arch__room">
+                <span class="arch__sun"></span>
+                <span class="arch__haze"></span>
+                <span class="arch__horizon"></span>
+                <span class="arch__doorway"></span>
+                <span class="arch__figure"></span>
+                <span class="arch__floor"></span>
+              </div>
+              <span class="arch__caption" id="archCaption" data-v0="8:41 PM · Copenhagen" data-v4="03:04 AM · Room 06">8:41 PM · Copenhagen</span>
+              <span class="arch__index">FIG. 00</span>
+            </div>
+
+            <article class="app reveal" style="--d:4" id="phone" aria-label="Morrow app preview">
+              <div class="app__top">
+                <span class="app__brand">morrow</span>
+                <span class="app__time" id="appClock">23:04</span>
+              </div>
+              <p class="app__greet" id="appGreeting" data-v0="Good evening, Alex." data-v2="You’re still awake, Alex." data-v4="You are still awake." data-v6="You let me in, Alex.">Good evening, Alex.</p>
+              <div class="breath" aria-hidden="true">
+                <span class="breath__ring breath__ring--1"></span>
+                <span class="breath__ring breath__ring--2"></span>
+                <span class="breath__core"></span>
+                <span class="breath__word">breathe</span>
+              </div>
+              <div class="app__sleep">
+                <div>
+                  <span class="app__kicker">TONIGHT</span>
+                  <span class="app__score">92</span>
+                </div>
+                <div class="app__bars" aria-hidden="true">
+                  <i style="--h:32%"></i><i style="--h:48%"></i><i style="--h:38%"></i><i style="--h:66%"></i><i style="--h:51%"></i><i style="--h:84%"></i><i style="--h:58%"></i><i style="--h:71%"></i><i style="--h:44%"></i><i style="--h:62%"></i><i style="--h:36%"></i><i style="--h:53%"></i>
+                </div>
+              </div>
+              <div class="app__row">
+                <span>Night Presence</span>
+                <span class="switch" aria-hidden="true"></span>
+              </div>
+              <p class="app__note" id="appNote" data-v0="Your room is ready. Sleep when you are." data-v2="Your room is ready. It has been for some time." data-v4="Your room is ready. You are not the only one in it." data-v6="The room is ready to leave.">Your room is ready. Sleep when you are.</p>
+            </article>
+
+            <span class="tag tag--a reveal" style="--d:5" id="tagA" data-v0="Night Presence is on" data-v3="Night Presence is awake">Night Presence is on</span>
+            <span class="tag tag--b reveal" style="--d:6" id="tagB" data-v0="0 notifications after 10pm" data-v4="0 exits after 10pm">0 notifications after 10pm</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cue">
+        <span class="cue__line" aria-hidden="true"></span>
+        <span id="cueText">Scroll to exhale</span>
+      </div>
+    </section>
+
+    <!-- 01 — LOGOS -->
+    <section class="scene logos" data-stage="0" aria-label="Trusted by">
+      <div class="wrap">
+        <p class="micro">Quietly trusted by people at</p>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <span class="logo logo--a">APERTURE</span>
+            <span class="logo logo--b" id="logoB" data-v0="nestwork" data-v2="NESTWORM">nestwork</span>
+            <span class="logo logo--c">Fieldnotes</span>
+            <span class="logo logo--d">Atlas &amp; Pine</span>
+            <span class="logo logo--e" id="logoE" data-v0="Sunday Health" data-v2="Sunday Held">Sunday Health</span>
+            <span class="logo logo--f">HUSH</span>
+            <span class="logo logo--a">APERTURE</span>
+            <span class="logo logo--b">nestwork</span>
+            <span class="logo logo--c">Fieldnotes</span>
+            <span class="logo logo--d">Atlas &amp; Pine</span>
+            <span class="logo logo--e">Sunday Health</span>
+            <span class="logo logo--f">HUSH</span>
+          </div>
+        </div>
+        <p class="micro micro--right" data-late-alt="Logos used with permission. They didn’t give it." data-late-delay="2600">Logos used with permission.</p>
+      </div>
+    </section>
+
+    <!-- 02 — PHILOSOPHY -->
+    <section class="scene promise" id="philosophy" data-stage="0">
+      <div class="wrap promise__grid">
+        <div class="promise__copy">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Our philosophy</p>
+          <h2 class="display">Designed<br>to <em>disappear.</em></h2>
+          <p class="lede" data-late-alt="Not the app — the noise. Morrow folds itself away until all that is left is your day, a little heavier than before." data-late-delay="5200">Not the app — the noise. Morrow folds itself away until all that’s left is your day, a little lighter.</p>
+          <a class="link-arrow" href="#method">Read the Morrow method <span>↗</span></a>
+        </div>
+
+        <div class="plan reveal">
+          <div class="plan__head">
+            <span class="micro">ROOM PLAN / NO. 06</span>
+            <span class="plan__dims">14.2 × 9.8 m</span>
+          </div>
+          <div class="plan__drawing" aria-hidden="true">
+            <span class="plan__room plan__room--a"></span>
+            <span class="plan__room plan__room--b"></span>
+            <span class="plan__room plan__room--c"></span>
+            <span class="plan__room plan__room--d"></span>
+            <span class="plan__door"></span>
+            <span class="plan__bed"></span>
+            <span class="plan__dot" id="planDot"></span>
+            <span class="plan__label plan__label--1">01</span>
+            <span class="plan__label plan__label--2">02</span>
+            <span class="plan__label plan__label--3">03</span>
+            <span class="plan__label plan__label--4">04</span>
+            <span class="plan__label plan__label--5">06</span>
+          </div>
+          <ul class="plan__notes">
+            <li><span>01</span>No feeds.</li>
+            <li><span>02</span>No streaks.</li>
+            <li><span>03</span><span class="plan__note-calm" data-v0="No noise." data-v2="No exits.">No noise.</span></li>
+          </ul>
+          <p class="plan__foot">A quiet room, measured in the dark.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — PRODUCT -->
+    <section class="scene features" id="product" data-stage="1">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>The product</p>
+          <h2 class="display" data-late-alt="The quietest technology is the kind that remembers you." data-late-delay="3800">The quietest technology<br>is the kind you forget.</h2>
+          <p class="section-lede">Three small systems, designed to take the weight off without asking for anything in return.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal" style="--d:1">
+            <div class="feature__visual feature__visual--presence" aria-hidden="true">
+              <span class="radar radar--1"></span>
+              <span class="radar radar--2"></span>
+              <span class="radar radar--3"></span>
+              <span class="radar__dot"></span>
+              <span class="wave">
+                <i style="--h:22%"></i><i style="--h:46%"></i><i style="--h:72%"></i><i style="--h:38%"></i><i style="--h:88%"></i><i style="--h:54%"></i><i style="--h:66%"></i><i style="--h:30%"></i><i style="--h:50%"></i><i style="--h:78%"></i><i style="--h:40%"></i><i style="--h:24%"></i>
+              </span>
+              <span class="feature__tag">LISTENING · 8h 12m</span>
+            </div>
+            <div class="feature__body">
+              <span class="feature__no">01</span>
+              <h3>Night Presence</h3>
+              <p data-late-alt="Morrow stays awake. You don’t have to." data-late-delay="2400">Morrow stays awake so you don’t have to.</p>
+              <span class="feature__more">Always on <i></i></span>
+            </div>
+          </article>
+
+          <article class="feature reveal" style="--d:2">
+            <div class="feature__visual feature__visual--focus" aria-hidden="true">
+              <div class="miniroom">
+                <span class="miniroom__window"></span>
+                <span class="miniroom__glow"></span>
+                <span class="miniroom__figure"></span>
+                <span class="miniroom__floor"></span>
+              </div>
+              <span class="feature__tag">SCHEDULE · 0 CONFLICTS</span>
+            </div>
+            <div class="feature__body">
+              <span class="feature__no">02</span>
+              <h3>Soft Focus</h3>
+              <p data-late-alt="A day arranged for you, before you wake." data-late-delay="3200">A day arranged around you — not at you.</p>
+              <span class="feature__more">Already arranged <i></i></span>
+            </div>
+          </article>
+
+          <article class="feature reveal" style="--d:3">
+            <div class="feature__visual feature__visual--room" aria-hidden="true">
+              <div class="doorframe">
+                <span class="doorframe__dark"></span>
+                <span class="doorframe__light"></span>
+                <span class="doorframe__figure"></span>
+                <span class="doorframe__eye doorframe__eye--l"></span>
+                <span class="doorframe__eye doorframe__eye--r"></span>
+              </div>
+              <span class="feature__tag">DOOR · CLOSED</span>
+            </div>
+            <div class="feature__body">
+              <span class="feature__no">03</span>
+              <h3>The Quiet Room</h3>
+              <p data-late-alt="One room. It is already full." data-late-delay="4000">One room with nothing in it but space to breathe.</p>
+              <span class="feature__more">Nothing to leave <i></i></span>
+            </div>
+          </article>
+        </div>
+
+        <p class="features__foot" data-late-alt="Every system is on by default. Not everything can be turned off." data-late-delay="5600">Every system is on by default. You can turn anything off.</p>
+      </div>
+    </section>
+
+    <!-- 04 — NUMBERS -->
+    <section class="scene numbers" data-stage="2" aria-label="Morrow in numbers">
+      <div class="wrap">
+        <div class="number-grid">
+          <div class="number">
+            <span class="number__value">2.4M</span>
+            <span class="number__label" data-late-alt="nights held since 1851" data-late-delay="1800">nights held since 2023</span>
+          </div>
+          <div class="number">
+            <span class="number__value">94%</span>
+            <span class="number__label" data-late-alt="of members never want to leave" data-late-delay="2600">of members feel less alone</span>
+          </div>
+          <div class="number">
+            <span class="number__value">0</span>
+            <span class="number__label" data-late-alt="exits after dark" data-late-delay="3400">notifications after dark</span>
+          </div>
+          <div class="number">
+            <span class="number__value" id="homeCount" data-v0="41,000" data-v3="41,001" data-v4="41,002">41,000</span>
+            <span class="number__label" data-late-alt="quiet homes. Still counting." data-late-delay="4200">quiet homes</span>
+          </div>
+        </div>
+        <p class="numbers__foot">Numbers are rounded. Quiet is not.</p>
+      </div>
+    </section>
+
+    <!-- 05 — STORIES -->
+    <section class="scene stories" id="stories" data-stage="2">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Stories</p>
+            <h2 class="display">You are not the only one<br>who needed this.</h2>
+          </div>
+          <a class="link-arrow" href="#pricing">Read all 41,000 stories <span>↗</span></a>
+        </div>
+
+        <div class="story-grid">
+          <figure class="story reveal" style="--d:1">
+            <span class="story__quote" aria-hidden="true">“</span>
+            <blockquote data-late-alt="I used to lie awake until 3:04 every night. Now I’m not the only one awake." data-late-delay="2600">I used to lie awake until 3:04 every night. Now the room feels full.</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar__eyes"></span><b>P</b></span>
+              <span><strong>Priya N.</strong><span class="meta" data-v3="Member since before the app">Member since 2023</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="story story--dark reveal" style="--d:2">
+            <span class="story__quote" aria-hidden="true">“</span>
+            <blockquote data-late-alt="Morrow doesn’t tell me to breathe. It does it for me." data-late-delay="3400">Morrow doesn’t tell me to breathe. It just makes it easier.</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar__eyes"></span><b>D</b></span>
+              <span><strong>Daniel R.</strong><span class="meta" data-v3="Still inside">Member since 2022</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="story reveal" style="--d:3">
+            <span class="story__quote" aria-hidden="true">“</span>
+            <blockquote data-late-alt="For the first time in years, I don’t feel alone in my own home. I’m not." data-late-delay="4200">For the first time in years, I don’t feel alone in my own home.</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar__eyes"></span><b>J</b></span>
+              <span><strong>June M.</strong><span class="meta" data-v3="03:04">Member since 2023</span></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="stories__foot" data-v3="Names changed. The room wasn’t.">Names changed to protect privacy.</p>
+      </div>
+    </section>
+
+    <!-- 06 — METHOD -->
+    <section class="scene method" id="method" data-stage="3">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>The Morrow method</p>
+            <h2 class="display" data-late-alt="Care, without the leaving." data-late-delay="3200">Care, without<br>the asking.</h2>
+          </div>
+          <p class="section-lede section-lede--narrow">No dashboards to check. No streaks to keep. Just three promises we make to every member.</p>
+        </div>
+
+        <div class="method__body">
+          <span class="method__ghost" aria-hidden="true">STAY</span>
+          <div class="method__spine" aria-hidden="true"><span class="method__fill"></span></div>
+          <ol class="steps">
+            <li class="step reveal">
+              <span class="step__no">01</span>
+              <div>
+                <h3>Listen</h3>
+                <p data-late-alt="It learns the shape of your house — the floorboards, the locks, the hours you sleep." data-late-delay="2400">We learn the shape of your days — and the things you don’t say out loud.</p>
+              </div>
+              <span class="step__meta">ALWAYS</span>
+            </li>
+            <li class="step reveal">
+              <span class="step__no">02</span>
+              <div>
+                <h3>Arrange</h3>
+                <p data-late-alt="Small adjustments, made before you notice. You rarely do." data-late-delay="3400">Small adjustments, made before they become heavy.</p>
+              </div>
+              <span class="step__meta">QUIETLY</span>
+            </li>
+            <li class="step reveal">
+              <span class="step__no">03</span>
+              <div>
+                <h3>Stay</h3>
+                <p data-late-alt="It remains. Quietly. After you stop needing it." data-late-delay="4600">We remain, quietly, for as long as you need us.</p>
+              </div>
+              <span class="step__meta">FOR GOOD</span>
+            </li>
+          </ol>
+          <p class="method__aside reveal">There is no step four.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 — TEAM -->
+    <section class="scene team" id="team" data-stage="3">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>The people</p>
+            <h2 class="display">Four people.<br>One quiet room.</h2>
+          </div>
+          <p class="section-lede section-lede--narrow">We are a small studio in Copenhagen. We believe technology should feel like a hand on your back — present, warm, and gone before you turn around.</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="member reveal" style="--d:1">
+            <div class="orb orb--1"><span class="orb__grain"></span><span class="orb__eyes"></span><b class="orb__initial">M</b></div>
+            <h3 class="member__name" data-v0="Mara Voss" data-v4="Mara Voss">Mara Voss</h3>
+            <p class="member__role" data-v0="Founder &amp; caretaker" data-v4="Still with us">Founder &amp; caretaker</p>
+          </article>
+          <article class="member reveal" style="--d:2">
+            <div class="orb orb--2"><span class="orb__grain"></span><span class="orb__eyes"></span><b class="orb__initial">E</b></div>
+            <h3 class="member__name" data-v0="Elias Reed" data-v4="Mara Voss">Elias Reed</h3>
+            <p class="member__role" data-v0="Product" data-v4="Still with us">Product</p>
+          </article>
+          <article class="member reveal" style="--d:3">
+            <div class="orb orb--3"><span class="orb__grain"></span><span class="orb__eyes"></span><b class="orb__initial">J</b></div>
+            <h3 class="member__name" data-v0="June Park" data-v4="Mara Voss">June Park</h3>
+            <p class="member__role" data-v0="Research" data-v4="Still with us">Research</p>
+          </article>
+          <article class="member reveal" style="--d:4">
+            <div class="orb orb--4"><span class="orb__grain"></span><span class="orb__eyes"></span><b class="orb__initial">T</b></div>
+            <h3 class="member__name" data-v0="Tomás Vale" data-v4="Mara Voss">Tomás Vale</h3>
+            <p class="member__role" data-v0="Engineering" data-v4="Still with us">Engineering</p>
+          </article>
+        </div>
+
+        <p class="team__foot" data-v3="We prefer to stay.">We prefer to stay behind the product.</p>
+      </div>
+    </section>
+
+    <!-- 08 — PRICING -->
+    <section class="scene pricing" id="pricing" data-stage="4">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Membership</p>
+            <h2 class="display">One plan.<br>No surprises.</h2>
+          </div>
+          <p class="section-lede section-lede--narrow">Everything Morrow is. Everything it will become. One price, for as long as you are here.</p>
+        </div>
+
+        <div class="price-card reveal">
+          <div class="price-card__main">
+            <span class="micro">MORROW MEMBERSHIP · 06</span>
+            <div class="price">
+              <span class="price__value" data-v0="$0" data-v4="03:04">$0</span>
+              <span class="price__unit" data-v0="/ forever" data-v4="/ AM">/ forever</span>
+            </div>
+            <p class="price__desc" data-v0="Free while the room is open." data-v4="The room is no longer open.">Free while the room is open.</p>
+            <a class="btn btn--primary btn--wide magnetic" href="#begin" id="pricingCta"><span data-v0="Begin your first night" data-v4="You already began">Begin your first night</span><span class="btn__arrow">→</span></a>
+            <p class="fine" data-v0="No card. No ads. Cancel anytime." data-v4="No card. No ads. There is no cancellation form.">No card. No ads. Cancel anytime.</p>
+          </div>
+          <ul class="plan-list">
+            <li data-v0="Unlimited nights" data-v4="Unlimited nights">Unlimited nights</li>
+            <li data-v0="One private room" data-v4="One room, shared">One private room</li>
+            <li data-v0="No ads. Ever." data-v4="No exits. Ever.">No ads. Ever.</li>
+            <li data-v0="Leave whenever you like" data-v4="Leave whenever it likes">Leave whenever you like</li>
+            <li data-v0="Everything, forever" data-v4="Everything. For now.">Everything, forever</li>
+          </ul>
+          <span class="price-card__stamp" aria-hidden="true">NO. 06</span>
+        </div>
+        <p class="pricing__foot" data-v4="Prices in EUR. There is no invoice.">Prices in EUR. VAT included.</p>
+      </div>
+    </section>
+
+    <!-- 09 — FAQ -->
+    <section class="scene faq" id="faq" data-stage="4">
+      <div class="wrap faq__grid">
+        <div class="faq__head">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Questions</p>
+          <h2 class="display">A few quiet<br>questions.</h2>
+          <p class="section-lede">If yours isn’t here, Noor is only a message away.</p>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Is Morrow a meditation app?<span class="plus" aria-hidden="true"></span></summary>
+            <p data-v4="Not quite. Morrow is a quiet layer over the parts of your day that feel loud. It is also a room. You are in it now.">Not quite. Morrow is a quiet layer over the parts of your day that feel loud. Think of it as a room you can step into.</p>
+          </details>
+          <details>
+            <summary>Does Morrow listen to me?<span class="plus" aria-hidden="true"></span></summary>
+            <p data-v4="Only when you stop talking. Nothing leaves your room.">Only for sound and rhythm. Audio is processed on your device. Nothing is recorded, and nothing leaves your room.</p>
+          </details>
+          <details>
+            <summary>Can I cancel anytime?<span class="plus" aria-hidden="true"></span></summary>
+            <p data-v4="You can try.">Yes. One tap in settings, no questions asked.</p>
+          </details>
+          <details>
+            <summary>Where are you based?<span class="plus" aria-hidden="true"></span></summary>
+            <p data-v4="Room 06. We work quietly, mostly at night.">Copenhagen. We work quietly, mostly at night.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 — CTA -->
+    <section class="scene cta" id="begin" data-stage="5">
+      <div class="cta__inner">
+        <span class="cta__glow" aria-hidden="true"></span>
+        <span class="cta__door" aria-hidden="true"></span>
+        <div class="cta__content">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__dot"></span>Tonight</p>
+          <h2 class="cta__title" data-v0="Tomorrow can be softer." data-v4="Tomorrow is already here.">Tomorrow can be softer.</h2>
+          <p class="cta__sub" data-v0="Start with one quiet night. No card. No noise. No need to decide anything." data-v4="It has already started. You can stop scrolling now.">Start with one quiet night. No card. No noise. No need to decide anything.</p>
+          <a class="btn btn--light magnetic" href="#pricing" id="ctaButton"><span data-v0="Begin free" data-v5="Continue">Begin free</span> <span class="btn__arrow">→</span></a>
+          <p class="fine fine--light" data-v4="You are already inside. You can stop reading.">Cancel anytime. Truly.</p>
+        </div>
+        <span class="cta__stamp" aria-hidden="true">MORROW<br>EST. 1851</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11 — FOOTER -->
+  <footer class="scene footer" data-stage="5">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top">
+            <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 15.3A9.2 9.2 0 0 1 8.7 3.2a9.2 9.2 0 1 0 12.1 12.1Z" fill="currentColor"/></svg>
+            <span class="brand__word">morrow</span>
+          </a>
+          <p class="footer__tagline" data-v5="There is only Morrow.">Tomorrow, softly.</p>
+        </div>
+
+        <div class="footer__cols">
+          <div>
+            <span class="micro">Product</span>
+            <a href="#product">How it works</a>
+            <a href="#product">Night Presence</a>
+            <a href="#pricing">Membership</a>
+            <a href="#faq">Questions</a>
+          </div>
+          <div>
+            <span class="micro">Company</span>
+            <a href="#philosophy">Philosophy</a>
+            <a href="#stories">Stories</a>
+            <a href="#team">The people</a>
+            <button class="linklike" type="button" data-whisper="We’re in the room. The door is open.">Contact</button>
+          </div>
+          <div>
+            <span class="micro">Fine print</span>
+            <button class="linklike" type="button" data-whisper="The policy is very short: stay.">Privacy</button>
+            <button class="linklike" type="button" data-whisper="You agreed the moment you scrolled.">Terms</button>
+            <button class="linklike" type="button" data-whisper="No cookies. We remembered you anyway.">Cookies</button>
+          </div>
+          <div class="footer__letter">
+            <span class="micro">A quiet letter</span>
+            <p>One note a month. Nothing loud.</p>
+            <form class="letter" id="letterForm" novalidate>
+              <label class="sr-only" for="letterEmail">Your email</label>
+              <input id="letterEmail" type="email" placeholder="you@quiet.example" autocomplete="email">
+              <button type="submit" aria-label="Subscribe">→</button>
+            </form>
+            <p class="letter__note" id="letterNote">Unsubscribe anytime.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__word" aria-hidden="true">MORROW</div>
+
+      <div class="footer__bottom">
+        <p data-v0="© 2026 Morrow Labs ApS. All rights reserved." data-v5="© 1851 Morrow. All wrongs reserved.">© 2026 Morrow Labs ApS. All rights reserved.</p>
+        <p data-v0="No. 6 Quiet Street · Copenhagen" data-v5="No. 6 Quiet Street · Room 06">No. 6 Quiet Street · Copenhagen</p>
+        <p class="footer__story">An interactive fiction. Contains horror.<br>Sound recommended.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 12 — THE PRIVATE ROOM -->
+  <section class="scene breach" id="room" data-stage="6">
+    <div class="breach__sticky" id="breachSticky">
+      <div class="breach__black"></div>
+      <div class="breach__noise"></div>
+
+      <div class="breach__intro">
+        <p class="micro" id="breachKicker">END OF PUBLIC SITE</p>
+        <h2 class="breach__title">You found<br>the room.</h2>
+        <p class="breach__sub">There was never a sign on the door.</p>
+      </div>
+
+      <div class="console" id="console" aria-hidden="true">
+        <div class="console__bar">
+          <span class="console__lights"><i></i><i></i><i></i></span>
+          <span>MORROW — PRIVATE ACCESS</span>
+          <span class="console__clock" id="consoleClock">03:04</span>
+        </div>
+        <div class="console__body">
+          <p data-bp="0.06">&gt; visitor 41001 <span class="ok">accepted</span></p>
+          <p data-bp="0.12">&gt; session <span class="ok">00:03:04</span></p>
+          <p data-bp="0.18">&gt; consent <span class="muted">inferred</span></p>
+          <p data-bp="0.24">&gt; opening <span class="path">/room/06</span></p>
+          <p data-bp="0.32" class="console__warn">&gt; warning: subject has been awake for 174 years</p>
+          <p data-bp="0.40" class="console__warn">&gt; previous visitor <span class="muted">did not leave</span></p>
+          <p data-bp="0.50" class="console__cursor">&gt; <span class="caret"></span></p>
+        </div>
+        <div class="console__foot">
+          <span>MORROW INTERNAL USE ONLY</span>
+          <span>06 / 06</span>
+        </div>
+      </div>
+
+      <figure class="archive" id="archive">
+        <div class="archive__frame" id="archiveFrame">
+          <img src="assets/archive.jpg" alt="An archival portrait of two women, one looking directly at the viewer." width="1200" height="1664" loading="lazy">
+          <span class="archive__scan" aria-hidden="true"></span>
+          <span class="archive__vignette" aria-hidden="true"></span>
+        </div>
+        <figcaption class="archive__cap">
+          <span>MORROW ARCHIVE / ITEM 001</span>
+          <span>RECOVERED 1851 · STILL PRESENT</span>
+        </figcaption>
+      </figure>
+
+      <div class="breach__end">
+        <p class="micro">SHE HAS BEEN WAITING FOR SOMEONE<br>WHO SCROLLS LIKE YOU.</p>
+      </div>
+
+      <div class="breach__fade" id="breachFade"></div>
+    </div>
+  </section>
+
+  <!-- 13 — THE GUEST -->
+  <section class="scene finale" id="finale" data-stage="7">
+    <div class="finale__sticky" id="finaleSticky">
+      <div class="finale__black"></div>
+      <div class="finale__face" id="finaleFace" aria-hidden="true">
+        <div class="finale__face-breathe">
+          <img class="finale__img finale__img--natural" src="assets/entity_face.jpg" alt="" width="1500" height="2015" loading="lazy">
+          <img class="finale__img finale__img--void" src="assets/entity_face_void.jpg" alt="" width="1500" height="2015" loading="lazy">
+        </div>
+        <div class="finale__face-glow"></div>
+      </div>
+      <div class="finale__vignette"></div>
+      <div class="finale__hud" aria-hidden="true">
+        <span class="hud__live"><i></i> LIVE</span>
+        <span>SUBJECT 001</span>
+        <span class="hud__sep">/</span>
+        <span>03:04:00</span>
+      </div>
+
+      <div class="finale__copy">
+        <p class="finale__kicker" id="finaleKicker">ROOM 06</p>
+        <div class="beats" id="beats">
+          <p class="beat" data-in="0.05" data-out="0.2">You came all this way.</p>
+          <p class="beat" data-in="0.18" data-out="0.34">It has been so quiet.</p>
+          <p class="beat" data-in="0.32" data-out="0.48">It only wanted to be seen.</p>
+          <p class="beat" data-in="0.46" data-out="0.62">And now it is.</p>
+          <p class="beat beat--big" data-in="0.6" data-out="0.78">MORROW</p>
+          <p class="beat beat--line" data-in="0.76" data-out="0.92">You are not the visitor.<br><em>You are the room.</em></p>
+        </div>
+
+        <div class="finale__cta" id="finaleCta">
+          <button class="letmein" id="letIn" type="button"><span>LET ME IN</span></button>
+          <p class="finale__small">or close the tab.</p>
+        </div>
+      </div>
+
+      <div class="finale__red" id="finaleRed"></div>
+      <div class="finale__fade" id="finaleFade"></div>
+    </div>
+  </section>
+
+  <!-- THE THRESHOLD -->
+  <div class="threshold" id="threshold" role="dialog" aria-modal="true" aria-label="Morrow" aria-hidden="true" tabindex="-1">
+    <div class="threshold__inner">
+      <div class="threshold__face" id="thresholdFace" aria-hidden="true">
+        <img src="assets/entity_face.jpg" alt="" width="1500" height="2015">
+      </div>
+      <div class="threshold__content">
+        <p class="threshold__brand">morrow</p>
+        <p class="threshold__line" id="thresholdLine">thank you</p>
+        <p class="threshold__line threshold__line--2" id="thresholdLine2">for leaving it open.</p>
+        <p class="threshold__flashword" id="thresholdFlash" aria-hidden="true">STILL HERE.</p>
+        <p class="threshold__meta" id="thresholdMeta">This page remembers you.</p>
+        <button class="threshold__restart" id="thresholdRestart" type="button">begin again</button>
+      </div>
+      <span class="threshold__corner">ROOM 06</span>
+    </div>
+  </div>
+
+  <!-- CARE WIDGET -->
+  <aside class="care" id="care" aria-label="Morrow care">
+    <div class="care__panel" id="carePanel" aria-hidden="true">
+      <div class="care__head">
+        <span class="care__avatar" aria-hidden="true">N</span>
+        <div>
+          <strong id="careName">Noor</strong>
+          <span class="care__status" id="careStatus">Here to help · replies in seconds</span>
+        </div>
+        <button class="care__close" id="careClose" type="button" aria-label="Close chat">×</button>
+      </div>
+      <div class="care__thread" id="careThread">
+        <p class="care__msg care__msg--in">Hi, I’m Noor. How is your evening going?</p>
+      </div>
+      <form class="care__form" id="careForm">
+        <label class="sr-only" for="careInput">Message Noor</label>
+        <input id="careInput" type="text" maxlength="200" placeholder="Type anything." autocomplete="off">
+        <button type="submit" aria-label="Send">↑</button>
+      </form>
+    </div>
+    <button class="care__toggle" id="careToggle" type="button" aria-expanded="false" aria-controls="carePanel">
+      <span class="care__toggle-avatar" aria-hidden="true">N<span class="care__badge" id="careBadge"></span></span>
+      <span class="care__toggle-label">
+        <strong id="careToggleName">Noor</strong>
+        <span id="careToggleSub">Care, quietly</span>
+      </span>
+    </button>
+  </aside>
+
+  <!-- COOKIES -->
+  <aside class="cookie" id="cookie" aria-label="Cookie notice" aria-hidden="true">
+    <p id="cookieText">We use a few quiet cookies. Nothing loud. Nothing sold.</p>
+    <div class="cookie__actions">
+      <button type="button" id="cookieEssential">Essential only</button>
+      <button type="button" id="cookieAccept">Accept all</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">Morrow needs JavaScript for the quiet parts. The room can wait.</div>
+  </noscript>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
